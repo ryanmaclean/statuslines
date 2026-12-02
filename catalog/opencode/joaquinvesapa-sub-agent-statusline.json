@@ -22,7 +22,7 @@
     "package": "opencode-subagent-statusline",
     "version": "1.3.0",
     "integrity": "sha512-YmCwC8cFe0WZmm9GWskmR2QspS11GMtUf8DflqnFplRPT+nxhlEGV8IOHLo4sFuRGRkThloB++XKo8DvCQfnaw==",
-    "deps_lock_sha256": "b9f554256aba375984a06e4b4d67d7926549a39343791f5b35ca4cc5911c5cea"
+    "deps_lock_sha256": "980f51aabae72daf737d529f8bbf01577b26152d9f725f319a8fb64a78be8a33"
   },
   "configs": {},
   "tags": [

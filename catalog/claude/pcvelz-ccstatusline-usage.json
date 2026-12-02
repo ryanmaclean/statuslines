@@ -22,7 +22,7 @@
     "package": "ccstatusline-usage",
     "version": "2.4.10",
     "integrity": "sha512-6dMniffBoIYWkVUqXX9kbPBX/c7QD1toEJuX6mXk/T0KR3aSWVaOQnJZbwd8CmbuPpsWXnNTd7G6zRZgn1Xpig==",
-    "deps_lock_sha256": "e25431d142fc42c20a67c33dec69ced982e72bcfa39df252285ae9be6ad76c5e"
+    "deps_lock_sha256": "44bc2823250b3f7ab8fd3344411e37865c648fa5597190d46d2c597e58bc5d0f"
   },
   "configs": {
     "claude": {
