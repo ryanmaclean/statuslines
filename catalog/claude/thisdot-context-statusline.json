@@ -22,7 +22,7 @@
     "package": "@this-dot/claude-code-context-status-line",
     "version": "0.2.2",
     "integrity": "sha512-Bf1FS9RRQaTrOYVWJncEgfMPLYMCzVT83H9P6q4KaQMi9GlhQLt3IxV/AzvsaicKZ5KLzGARD1ebdttjGI6aig==",
-    "deps_lock_sha256": "a893c0f00e13a62c02ccea5d5426b256d7dfbbaec93042ea8f2ad398c29ba43d"
+    "deps_lock_sha256": "cf6acc2cf36d87dd47ab68dad88f043705da38ddb133becd93f6b844bae2396c"
   },
   "configs": {
     "claude": {

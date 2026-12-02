@@ -3,7 +3,7 @@
   "slug": "kamranahmedse-claude-statusline",
   "package": "@kamranahmedse/claude-statusline",
   "version": "1.0.7",
-  "captured_at": "2026-11-25",
+  "captured_at": "2026-12-02",
   "deps": {
     "@kamranahmedse/claude-statusline@1.0.7": "sha512-1Vld8Uu5ISttDVh3+RUSN94cCNtlPv2RSZ7e65F4dYkfpZVuBdBiVnZ9CmF0O7uZzl7uEK3l1NG0RLUayyos0Q=="
   }

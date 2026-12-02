@@ -21,7 +21,7 @@
     "type": "npm-global",
     "package": "claude-buddy-statusline",
     "version": "0.2.9",
-    "deps_lock_sha256": "d156c016f39cb9ba2e20c39323e6c3ac92a1aaaa70337e6c4370b65f55849a0b",
+    "deps_lock_sha256": "c0b06137f0d121da35166bc0b677186b0ca138b1958b50c2b33d76e52f8218c3",
     "integrity": "sha512-kGb5hBeHofk7+4ZSW9riWAtG2Wy7jVCAkm7JLAXaCz52RPpINsqIddy68VpOQ5S17A3hs3uhUdPme9sUKKsbSA=="
   },
   "configs": {
