@@ -64,7 +64,7 @@
     "quarantined_at": null,
     "attestation": {
       "available": true,
-      "checked_at": "2026-11-26T09:50:46.167Z",
+      "checked_at": "2026-12-03T09:53:12.653Z",
       "predicate_type": "https://slsa.dev/provenance/v1",
       "issuer": "https://github.com/actions/runner/github-hosted",
       "build_workflow": "github.com/laveez/ccsl/.github/workflows/release.yml@refs/tags/v0.4.1",
