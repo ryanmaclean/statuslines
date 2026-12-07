@@ -26,8 +26,8 @@
   "install": {
     "type": "npx",
     "package": "tokscale",
-    "version": "4.23.1",
-    "integrity": "sha512-mSZAGT24apdt8mESc4+d4LX1x2GTBwjrxWjI7fP8NwWqvDsM2nASvJyePC7DwAZpimH2cIJ3XMaEkwwz3t15cg==",
+    "version": "4.24.0",
+    "integrity": "sha512-axmKvpSNtOetWZheKuvHskjzNkjEScE0XmWwNbksS6RYfthLLE32q8HVsBOZhgdyhrSnc5UG3q6tuwzSXUg/FA==",
     "deps_lock_sha256": "86b7f123c31a9dcc3fbd27ffb835ab3a640b8dde129b3e2bf084a41193ab9213"
   },
   "configs": {},
@@ -41,7 +41,7 @@
   "security": {
     "has_install_scripts": false,
     "license_observed": "MIT",
-    "last_audit": "2026-11-23",
+    "last_audit": "2026-12-07",
     "attestation": {
       "available": false,
       "checked_at": "2026-11-26T09:50:46.167Z",

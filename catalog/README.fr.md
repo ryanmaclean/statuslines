@@ -1044,7 +1044,7 @@ Légende : **ok** = licence OSI-permissive, recettes d'installation/configuratio
 - **Cibles:** claude, opencode, gemini, codex, amp, cursor, kimi
 - **Description:** Traqueur d'usage de jetons multi-CLI qui lit les données de session locales de nombreux outils de codage IA (Claude Code, OpenCode, Codex, Gemini, Cursor, Amp, Kimi, et d'autres) avec une tarification alimentée par LiteLLM.
 - **Notes:** Use as a data source for a custom statusline (e.g. `npx -y tokscale@latest --json`) rather than as the statusline itself.
-- **Installation:** `npx --ignore-scripts -y tokscale@4.23.1`
+- **Installation:** `npx --ignore-scripts -y tokscale@4.24.0`
 
 ### `victory-c-fitpet` — [FitPet](https://github.com/victory-c/fitpet)
 
