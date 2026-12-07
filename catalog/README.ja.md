@@ -1044,7 +1044,7 @@ Claude Code、OpenCode、Gemini CLI、Codex CLI 向けのサードパーティ s
 - **対象:** claude, opencode, gemini, codex, amp, cursor, kimi
 - **説明:** Claude Code・OpenCode・Codex・Gemini・Cursor・Amp・Kimi など多数の AI コーディングツールのローカルセッションデータを読み取り、LiteLLM から取得した価格情報でトークン使用量を追跡するクロス CLI 対応ツール。
 - **備考:** Use as a data source for a custom statusline (e.g. `npx -y tokscale@latest --json`) rather than as the statusline itself.
-- **インストール:** `npx --ignore-scripts -y tokscale@4.23.1`
+- **インストール:** `npx --ignore-scripts -y tokscale@4.24.0`
 
 ### `victory-c-fitpet` — [FitPet](https://github.com/victory-c/fitpet)
 

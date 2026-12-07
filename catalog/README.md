@@ -1044,7 +1044,7 @@ Legend: **ok** = OSI-permissive license, install/configure recipes shipped. **re
 - **Targets:** claude, opencode, gemini, codex, amp, cursor, kimi
 - **Description:** Cross-CLI token-usage tracker that reads local session data from many AI coding tools (Claude Code, OpenCode, Codex, Gemini, Cursor, Amp, Kimi, and more) with LiteLLM-fed pricing.
 - **Notes:** Use as a data source for a custom statusline (e.g. `npx -y tokscale@latest --json`) rather than as the statusline itself.
-- **Install:** `npx --ignore-scripts -y tokscale@4.23.1`
+- **Install:** `npx --ignore-scripts -y tokscale@4.24.0`
 
 ### `victory-c-fitpet` — [FitPet](https://github.com/victory-c/fitpet)
 
