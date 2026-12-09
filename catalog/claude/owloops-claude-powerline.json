@@ -22,7 +22,7 @@
     "package": "@owloops/claude-powerline",
     "version": "1.28.0",
     "integrity": "sha512-p9Royz+gbj8Ex4dBfwLfKye4u96c5WdVLAbI60r85FMVWErZMW7csjeV6SbSWDIWrwahlW7Fm24cKtz8rXeEgw==",
-    "deps_lock_sha256": "b3f2701b1155fca2209c144049b56d517065dbdf8dd7b02103291146bc8d07a0"
+    "deps_lock_sha256": "c5836e3c6c9fe45add29143fbb7c2cb16ef48292154551fc5947d185711dc38e"
   },
   "configs": {
     "claude": {

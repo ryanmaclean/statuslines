@@ -22,7 +22,7 @@
     "package": "ccsl",
     "version": "0.4.1",
     "integrity": "sha512-v710wqk1ln9FpoClDj8JqyCr4yBHzcBPLkMFYRNnYPrIg3SPu8EUf/xc1112WKNvBrotsjV+y/eppnkl8yCcaA==",
-    "deps_lock_sha256": "29f538c551d430ea16229ba7804559afc8b1ff8e7c572e9364c5c2b42346d167"
+    "deps_lock_sha256": "d19f1062ef562e574c93a548fa50acd57faac192c683206984afe34c7dac3629"
   },
   "configs": {
     "claude": {

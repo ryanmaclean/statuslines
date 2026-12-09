@@ -22,7 +22,7 @@
     "package": "ocstatusline",
     "version": "0.1.0",
     "integrity": "sha512-p4zsoHAx9/dPYEauvImuMWSe6HbxHbMufp1legtBfy5Gl2V4oPYc3HagnZKx89Z1kReBm9jquUJIIpiWQhjWkA==",
-    "deps_lock_sha256": "93ae25e7c231496d8c90d7ccf289b7814cb573f2ead3ae0bdf8be96b4502410e"
+    "deps_lock_sha256": "b79b0271c685524a501f49b333206f4017c8c007296450e2a0794f177d693d71"
   },
   "configs": {},
   "tags": [
