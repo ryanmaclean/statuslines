@@ -28,7 +28,7 @@
     "package": "tokscale",
     "version": "4.23.1",
     "integrity": "sha512-mSZAGT24apdt8mESc4+d4LX1x2GTBwjrxWjI7fP8NwWqvDsM2nASvJyePC7DwAZpimH2cIJ3XMaEkwwz3t15cg==",
-    "deps_lock_sha256": "86b7f123c31a9dcc3fbd27ffb835ab3a640b8dde129b3e2bf084a41193ab9213"
+    "deps_lock_sha256": "ab519c2472c786579d7d3bc992230789ca95135e3a120425f90849882ca59e2e"
   },
   "configs": {},
   "tags": [

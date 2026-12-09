@@ -3,7 +3,7 @@
   "slug": "ramtinj95-opencode-tokenscope",
   "package": "@ramtinj95/opencode-tokenscope",
   "version": "2.1.0",
-  "captured_at": "2026-11-25",
+  "captured_at": "2026-12-09",
   "deps": {
     "@huggingface/tokenizers@0.1.3": "sha512-8rF/RRT10u+kn7YuUbUg0OF30K8rjTc78aHpxT+qJ1uWSqxT1MHi8+9ltwYfkFYJzT/oS+qw3JVfHtNMGAdqyA==",
     "@ramtinj95/opencode-tokenscope@2.1.0": "sha512-0Px3VXUknXIME0irtGpApcmS7a2N8E5T7dcKmNkvTLsXYdK5ba0e2L4VcxUoWlWVDVF4po8yhS9i4eV/04AQ6w==",
