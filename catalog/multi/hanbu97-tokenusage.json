@@ -23,7 +23,7 @@
     "package": "tokenusage",
     "version": "1.5.2",
     "integrity": "sha512-TQyzHwIEXGn+61ZhAXPE55UILqP1MABLOhosKZW8PPPLy/XghspUt4VLXyT9CcbGz++A0JtsdYNW1u/mG7CEaQ==",
-    "deps_lock_sha256": "d2cc2ff3877b63c89aa7fc8781020e0809b6bd664e1f59bf5b82267c4466f72b"
+    "deps_lock_sha256": "6d38dd1511375467398a601fcd7074595b4f459dc6b459773e61687b9026d4f4"
   },
   "configs": {},
   "tags": [
