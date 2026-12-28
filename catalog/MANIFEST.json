@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T18:59:36.943Z",
+  "generated_at": "2026-12-28T03:42:02.463Z",
   "entries": [
     {
       "slug": "0xhanniba1-cc-codex-statusline",
@@ -505,7 +505,7 @@
     {
       "slug": "tokscale",
       "path": "catalog/multi/tokscale.json",
-      "sha256": "14c9cfda7022957f10ed4f4af0bc37e09af24375892103ae364d088f8ec89746"
+      "sha256": "a5e6836378145ca68e77dca4123e37e181b081562f5c31fd2c2c3fe637bc9bda"
     },
     {
       "slug": "victory-c-fitpet",
