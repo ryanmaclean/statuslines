@@ -22,7 +22,7 @@
     "package": "claude-statusline-powerline",
     "version": "0.0.19",
     "integrity": "sha512-R4TiMbjgT7EUio6CMjLfc+bMW1mLcEsbWJf9imXJKLcEWPYqXLtZk3ikVk6MXTgGPlgvkkgkefLIQtUB9nbP1A==",
-    "deps_lock_sha256": "b4dba6945863441db08468a76ad4c51d0fffde6e10b3ab417e6d74f119d14b41"
+    "deps_lock_sha256": "5a54ddd60b58c9e73606ad2baddca74addbb1de3599384356a767e42c9c17b62"
   },
   "configs": {
     "claude": {
